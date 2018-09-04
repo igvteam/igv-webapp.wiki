@@ -4,7 +4,7 @@
  {
    genomes: string or array,
    igvConfig: object
-   googleConfig: object
+   clientId: string
    urlShortener:  function or object
 
 }
@@ -53,27 +53,26 @@ Example:
 igvConfig:  {
          queryParametersSupported: true,
          showChromosomeWidget: true,
-         genome: "hg38"
+         genome: "hg38",
+         apiKey: "YOUR GOOGLE API KEY"  
 }
 
 ```
 
 ***
 
-## googleConfig
+## clientId
 
-Optional. 
+Optional.  A Google client_id.   If present a Google file picker will be added to the genomes and tracks menus.
 
 ***
 
 ## urlShortener
 
-Optional.  If provided will be used to shorten sharable URLs
+Function taking 1 argument, a URL.  Returns a shortened URL used by the "Share" features (email, twitter).
+
+Optional. 
 
 ```
-{
-    provider: string,
-    apiKey: string
-    shortenURL = function (url),
-}
+
 ```
