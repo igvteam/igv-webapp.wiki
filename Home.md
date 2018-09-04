@@ -69,10 +69,16 @@ Optional.  A Google client_id.   If present a Google file picker will be added t
 
 ## urlShortener
 
-Function taking 1 argument, a URL.  Returns a shortened URL used by the "Share" features (email, twitter).
+Optional.  A function taking 1 argument, a URL.  Returns a shortened URL used by the "Share" features (email, twitter).
 
-Optional. 
+Factory functions are provided to create urlShortenerFunctions for Bitly or Google services.  To use these you must obtain an accessToken (Bitly) or apiKey (Google) for your site
 
+```
+bitlyShortener(accessToken)
+googleShortener(apiKey)
+```
+
+  
 ```
 
 ```
