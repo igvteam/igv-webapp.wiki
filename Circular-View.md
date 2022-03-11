@@ -1,3 +1,5 @@
+_**Note: experimental feature available at https://igv.org/app-test**_
+
 This page describes the integration of igv-webapp with the  [JBrowse 2 circular view component](https://github.com/GMOD/jbrowse-components), 
 for exploring structural variants, chromatin interactions, and other long-distance interactions.  Currently this 
 integration supports structural variants from VCF files, paired and split-read alignments from BAM/CRAM files, 
@@ -12,7 +14,7 @@ Example contributed by Chee-Hong Wong of the [Wei Lab]() with data from
 [Oncogenic extrachromosomal DNA functions as mobile enhancers to globally amplify chromosomal transcription; Yanfen Zhu, Amit D. Gujar, et. al,
 Cell 2021; 39; 694-707](https://www.cell.com/cancer-cell/pdf/S1535-6108(21)00164-1.pdf)
 
-1. Open [https://igv.org/app](https://igv.org/app)
+1. Open [https://igv.org/app-test](https://igv.org/app-test)
 
 1. From the Sessions menu select ChIA-Pet - Wei Lab GSM3553630 
 
