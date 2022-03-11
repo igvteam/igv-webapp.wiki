@@ -17,23 +17,53 @@ Cell 2021; 39; 694-707](https://www.cell.com/cancer-cell/pdf/S1535-6108(21)00164
 
 1. Open [https://igv.org/app](https://igv.org/app)
 
-1. From the Sessions menu select ChIA-Pet - Wei Lab GSM3553630 [[/images/circview/chiapet/2.png]]
+1. From the Sessions menu select ChIA-Pet - Wei Lab GSM3553630 
 
-1. Select Show from the Circular View menu
+    [/images/circview/chiapet/2.png]]
 
-1. Right click over the rightmost panel in the upper Trans interactions track
+1. This is a large file.  After some time 2 tracks are loaded.  The top track contains inter-chromosomal interactions,
+the bottom intra-chromosomal interactions.   The tracks are split into 3 panels at loci of interest.
+
+    [[/images/circview/chiapet/3.png]]
+
+1. Select **_Show_** from the Circular View menu
+
+    [[/images/circview/chiapet/4.png]]
+
+1. Right click over the rightmost panel in the upper Trans interactions track.  **_Select Add interactions to circular view_**.
+
+    [[/images/circview/chiapet/5.png]]
+    
+    [[/images/circview/chiapet/6.png]]
 
 1. Add Trans interactions from the chr7 and chr8 panels
 
-1. Click Show Controls on the circular view panel.  Use sliders to adjust transparency of each chord set
+    [[/images/circview/chiapet/7.png]]
+
+1. Click **_Show Controls_** on the circular view panel.  Use sliders to adjust transparency of each chord set
+
+    [[/images/circview/chiapet/8.png]]
 
 1. Click Clear All from the circular view panel.
 
-1. To focus on dominant signals click the gear icon for the Trans Interactions track and set a minimum threshold of 9
+1. To focus on dominant signals click the gear icon [[/images/circview/chiapet/gear.png]] for the Trans Interactions 
+track and select Set data range.
 
-1. From the gear menu select Add interactions to circular view to add interactions from all panels
+    [[/images/circview/chiapet/9.png]]
+
+1. set a minimum threshold of 9
+
+    [[/images/circview/chiapet/10.png]]
+
+1. From the gear menu select **_Add interactions to circular view_** to add interactions from all panels
+
+    [[/images/circview/chiapet/12.png]]
+    
+    [[/images/circview/chiapet/13.png]]    
 
 1. Repeat for Cis Interactions track
+
+    [[/images/circview/chiapet/14.png]]    
 
 
 ### Structural variants from the SKBR3 cell line
