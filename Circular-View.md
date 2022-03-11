@@ -20,8 +20,8 @@ Cell 2021; 39; 694-707](https://www.cell.com/cancer-cell/pdf/S1535-6108(21)00164
 
     [[/images/circview/chiapet/2.png]]
 
-1. After some time 2 tracks are loaded.  The top track, **Trans Interactions**, contains inter-chromosomal interactions.
-The bottom track, **Cis Interactions**, contains intra-chromosomal interactions.   The tracks are split into 3 panels 
+1. After some time 2 tracks are loaded.  The top track contains inter-chromosomal interactions.
+The bottom track contains intra-chromosomal interactions.   The tracks are split into 3 panels 
 at loci of interest.
 
     [[/images/circview/chiapet/3.png]]
@@ -30,7 +30,7 @@ at loci of interest.
 
     [[/images/circview/chiapet/4.png]]
 
-1. Right click over the rightmost panel in the upper Trans interactions track.  **_Select Add interactions to circular view_**.
+1. Right click over the rightmost panel in the _**Trans Interactions**_ track.  **_Select Add interactions to circular view_**.
 
     [[/images/circview/chiapet/5.png]]
 
@@ -44,8 +44,8 @@ at loci of interest.
 
 1. Click Clear All from the circular view panel.
 
-1. To focus on dominant signals click the gear icon [[/images/circview/chiapet/gear.png]] for the Trans Interactions 
-track and select Set data range.
+1. To focus on dominant signals click the gear icon [[/images/circview/chiapet/gear.png]] for the _**Trans Interactions **_
+track and select _**Set data range**_.
 
     [[/images/circview/chiapet/9.png]]
 
@@ -57,11 +57,13 @@ track and select Set data range.
 
     [[/images/circview/chiapet/12.png]]
 
-1. Repeat for Cis Interactions track
+1. Repeat for _**Cis Interactions**_ track
 
     [[/images/circview/chiapet/14.png]]    
 
 
+
+***
 
 
 
