@@ -19,24 +19,23 @@ Cell 2021; 39; 694-707](https://www.cell.com/cancer-cell/pdf/S1535-6108(21)00164
 
 1. From the Sessions menu select ChIA-Pet - Wei Lab GSM3553630 
 
-    [/images/circview/chiapet/2.png]]
+    [[/images/circview/chiapet/2.png]]
 
-1. This is a large file.  After some time 2 tracks are loaded.  The top track contains inter-chromosomal interactions,
-the bottom intra-chromosomal interactions.   The tracks are split into 3 panels at loci of interest.
+1. After some time 2 tracks are loaded.  The top track, **Trans Interactions**, contains inter-chromosomal interactions.
+The bottom track, **Cis Interactions**, contains intra-chromosomal interactions.   The tracks are split into 3 panels 
+at loci of interest.
 
     [[/images/circview/chiapet/3.png]]
 
-1. Select **_Show_** from the Circular View menu
+1. Select **_Show_** from the **_Circular View_** menu.  This will open the circular view panel.
 
     [[/images/circview/chiapet/4.png]]
 
 1. Right click over the rightmost panel in the upper Trans interactions track.  **_Select Add interactions to circular view_**.
 
     [[/images/circview/chiapet/5.png]]
-    
-    [[/images/circview/chiapet/6.png]]
 
-1. Add Trans interactions from the chr7 and chr8 panels
+1. Repeat for the other 2 panels (chr7 and chr8)
 
     [[/images/circview/chiapet/7.png]]
 
@@ -58,8 +57,6 @@ track and select Set data range.
 1. From the gear menu select **_Add interactions to circular view_** to add interactions from all panels
 
     [[/images/circview/chiapet/12.png]]
-    
-    [[/images/circview/chiapet/13.png]]    
 
 1. Repeat for Cis Interactions track
 
