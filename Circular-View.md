@@ -11,7 +11,7 @@ and interaction pairs from bedPE and interact tracks.
 
 ### Genome wide chromatin interactions.  
 
-Example contributed by Chee-Hong Wong of the [Wei Lab]() with data from
+Example contributed by Chee-Hong Wong of the [Wei Lab](https://www.jax.org/research-and-faculty/research-labs/the-wei-lab) with data from
 [Oncogenic extrachromosomal DNA functions as mobile enhancers to globally amplify chromosomal transcription; Yanfen Zhu, Amit D. Gujar, et. al,
 Cell 2021; 39; 694-707](https://www.cell.com/cancer-cell/pdf/S1535-6108(21)00164-1.pdf)
 
