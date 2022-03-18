@@ -71,51 +71,31 @@ track and select _**Set data range**_.
 
 Data courtesy of the [Schatz Lab](http://schatz-lab.org/publications/SKBR3/).      _**Complex rearrangements and oncogene amplifications revealed by long-read DNA and RNA sequencing of the SKBR3 breast cancer cell line**_, Nattestad et al. (2017) [Genome Research doi: 10.1101/gr.231100.117](https://genome.cshlp.org/content/28/8/1126).
 
-#### PacBio long read analysis
-
-1. Start IGV
-
-1. Start Circular View app
-
-1. Verify the Circular View is enabled in View > Preferences > Advanced tab.
-
-1. Load the following session from the menu item **File > Load from URL**.  Note this is an unusually large and deep coverage long read file and initial loading can take up to 20 seconds.
-
-```
-https://raw.githubusercontent.com/igvteam/igv/master/test/sessions/circview/schatz_skbr3_longreads.xml
-```
-
-5. Right click over the "Sniffles variants" track and select "Add SVs to Circular View"
-
-5. Click "Clear All" from the Circular View app
-
-5. From IGV jump to gene "NEMF". (type NEMF in the IGV locus / search box and click "Go").
-
-1. Right click over alignments and select "Add Split Reads to Circular View".  You should now see arcs representing split reads from the region of NEMF in the circular view.
-
-1. Click on one of the arcs to chromosome 17 to see both regions in IGV.
-
-1. Right click over the reads for the rightmost panel (chr 17 region) and select "Add Split Reads to Circular View"
-
 
 #### Illumina analysis
 
-1. Start IGV
+1. Open [https://igv.org/app-test](https://igv.org/app-test)
 
-1. Start Circular View app
+1. From the Sessions menu select SKBR3 - Illumina (Schatz)
 
-1. Verify the Circular View is enabled in View > Preferences > Advanced tab.
+1. The session loads 2 tracks.  The top track _**Translocations (Delly)**_ contains structural variant calls, the second track paired-end alignments. Alignments are color-coded by the chromosomes of the mates.  
 
-1. Load the following session from the menu item **File > Load from URL**. 
+1. Select **_Show_** from the **_Circular View_** menu.  This will open the circular view panel.
 
-```
-https://raw.githubusercontent.com/igvteam/igv/master/test/sessions/circview/schatz_paired-end.xml
-```
+1. Right click over the _**Alignments**_ track and select _**Add discordant pairs to circular view**_.
 
-5. Jump to gene "NEMF". (type NEMF in the locus / search box and click "Go").
+1. Click on the arcs in the circular view to see connecting regions in IGV.
 
-1. Right click over the "Delly SVs" track and select "Add SVs to Circular View".
 
-1. Click on the arcs to chromosome 17 to see both regions in IGV.
+#### PacBio long read analysis
 
-1. Right click over the reads for the rightmost panel (chr 17 region) and select "Add Discordant Pairs to Circular View"
+1. From the Sessions menu select SKBR3 - Pacbio (Schatz)
+
+1. The session loads 2 tracks.  The top track _**Translocations (Sniffles)**_ contains structural variant calls, the second track paired-end alignments. Alignments are color-coded by the chromosomes of the mates.  
+
+1. Select **_Show_** from the **_Circular View_** menu.  This will open the circular view panel.
+
+1. Right click over the _**Alignments**_ track and select _**Add split reads to circular view**_.
+
+1. Click on the arcs in the circular view to see connecting regions in IGV.
+
