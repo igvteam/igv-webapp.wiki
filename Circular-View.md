@@ -89,7 +89,7 @@ Data courtesy of the [Schatz Lab](http://schatz-lab.org/publications/SKBR3/).   
 
 #### PacBio long read analysis
 
-1. From the Sessions menu select SKBR3 - Pacbio (Schatz)
+1. From the Sessions menu select SKBR3 - Pacbio (Schatz).   _Note: This is a large and unusually deep coverage long read dataset.  Its takes some time to load._
 
 1. The session loads 2 tracks.  The top track _**Translocations (Sniffles)**_ contains structural variant calls, the second track paired-end alignments. Alignments are color-coded by the chromosomes of the mates.  
 
