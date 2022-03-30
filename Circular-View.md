@@ -8,7 +8,7 @@ and interaction pairs from bedPE and interact tracks.
 
 ## Examples
 
-### Genome wide chromatin interactions
+### 1. Genome wide chromatin interactions
 
 Example contributed by Chee-Hong Wong of the [Wei Lab]() with data from
 [Oncogenic extrachromosomal DNA functions as mobile enhancers to globally amplify chromosomal transcription; Yanfen Zhu, Amit D. Gujar, et. al,
@@ -20,7 +20,7 @@ Cell 2021; 39; 694-707](https://www.cell.com/cancer-cell/pdf/S1535-6108(21)00164
 
     [[/images/circview/chiapet/2.png]]
 
-1. Two tracks are loaded. They are large and may take a few seconds to load. The top track contains _inter_-chromosomal interactions.
+1. Two BEDPE files are loaded. They are large and may take a few seconds to load. The top track contains _inter_-chromosomal interactions.
 The bottom track contains _intra_-chromosomal interactions.   Using the IGV multi-locus view, the tracks are split into three panels 
 at loci of interest on chromosomes 7, 8, and 12. 
 
@@ -63,7 +63,7 @@ track and select _**Set data range**_. Set the _**Minimum**_ threshold to 9 in t
 
 
 
-### Structural variants from the SKBR3 cell line
+### 2. Structural variants from the SKBR3 cell line
 
 Data courtesy of the [Schatz Lab](http://schatz-lab.org/publications/SKBR3/).      _**Complex rearrangements and oncogene amplifications revealed by long-read DNA and RNA sequencing of the SKBR3 breast cancer cell line**_, Nattestad et al. (2017) [Genome Research doi: 10.1101/gr.231100.117](https://genome.cshlp.org/content/28/8/1126).
 
@@ -74,7 +74,7 @@ Data courtesy of the [Schatz Lab](http://schatz-lab.org/publications/SKBR3/).   
 
 1. From the Sessions menu select _**SKBR3 - Illumina (Schatz)**_
 
-1. The session loads two tracks.  The top track _**Translocations (Delly)**_ contains structural variant calls; the second track contains paired-end alignments. The alignments are color-coded by the chromosomes of the mates.  
+1. The session loads two tracks. The top track _**Translocations (Delly)**_ contains structural variant calls from a VCF file; the second track contains paired-end alignments from a BAM file. The alignments are color-coded by the chromosomes of the mates; pairs where both reads  align to the same chromosome are grey.  
 
 1. Select **_Show_** from the **_Circular View_** menu.  This will open the circular view window.
 
@@ -87,7 +87,7 @@ Data courtesy of the [Schatz Lab](http://schatz-lab.org/publications/SKBR3/).   
 
 1. From the Sessions menu select _**SKBR3 - Pacbio (Schatz)**_.   _Note: This is a large and unusually deep coverage long-read dataset.  It takes some time to load._
 
-1. The session loads two tracks.  The top track _**Translocations (Sniffles)**_ contains structural variant calls; the second track contains paired-end alignments. The alignments are color-coded by the chromosomes of the mates.  
+1. The session loads two tracks.  The top track _**Translocations (Sniffles)**_ contains structural variant calls from a VCF file; the second track contains paired-end alignments from a BAM file. The alignments are color-coded by the chromosomes of the mates; pairs where both reads  align to the same chromosome are grey.  
 
 1. Select **_Show_** from the **_Circular View_** menu.  This will open the circular view window.
 
