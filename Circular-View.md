@@ -89,7 +89,7 @@ Data courtesy of the [Schatz Lab](http://schatz-lab.org/publications/SKBR3/).   
 
 1. From the Sessions menu select _**SKBR3 - Pacbio (Schatz)**_.   _Note: This is a large and unusually deep coverage long-read dataset.  It takes some time to load._
 
-1. The session loads two tracks.  The top track _**Translocations (Sniffles)**_ contains structural variant calls from a VCF file; the second track contains paired-end alignments from a BAM file. The alignments are color-coded by the chromosomes of the mates; pairs where both reads  align to the same chromosome are grey.  
+1. The session loads two tracks.  The top track _**Translocations (Sniffles)**_ contains structural variant calls from a VCF file; the second track contains long-read (Pacbio) alignments from a BAM file. The multicolor alignment blocks are "soft clips".
 
 1. Select **_Show_** from the **_Circular View_** menu.  This will open the circular view window.
 
