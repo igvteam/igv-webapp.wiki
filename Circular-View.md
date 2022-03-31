@@ -1,4 +1,3 @@
-_**Note: experimental feature available at https://igv.org/app-test**_
 
 This page describes the integration of the IGV-Web app with the [JBrowse 2 circular view component](https://github.com/GMOD/jbrowse-components), 
 for exploring structural variants, chromatin interactions, and other long-distance interactions.  Currently this 
@@ -14,7 +13,7 @@ Example contributed by Chee-Hong Wong of the [Wei Lab]() with data from
 [Oncogenic extrachromosomal DNA functions as mobile enhancers to globally amplify chromosomal transcription; Yanfen Zhu, Amit D. Gujar, et. al,
 Cell 2021; 39; 694-707](https://www.cell.com/cancer-cell/pdf/S1535-6108(21)00164-1.pdf)
 
-1. Open [https://igv.org/app-test](https://igv.org/app-test)
+1. Open [https://igv.org/app](https://igv.org/app)
 
 1. From the Sessions menu select _**ChIA-Pet - Wei Lab GSM3553630**_ 
 
@@ -70,7 +69,7 @@ Data courtesy of the [Schatz Lab](http://schatz-lab.org/publications/SKBR3/).   
 
 #### Illumina analysis
 
-1. Open [https://igv.org/app-test](https://igv.org/app-test)
+1. Open [https://igv.org/app](https://igv.org/app)
 
 1. From the Sessions menu select _**SKBR3 - Illumina (Schatz)**_
 
@@ -82,7 +81,9 @@ Data courtesy of the [Schatz Lab](http://schatz-lab.org/publications/SKBR3/).   
 
 1. Right click over the _**Alignments**_ track and select _**Add discordant pairs to circular view**_.
 
-1. Click on the chords in the circular view to see connecting regions in IGV.
+1. Click on the chords in the circular view to see connecting regions in IGV's multi-locus view.  
+
+    [[/images/circview/SKBR3/Illumina2.png]]    
 
 
 #### PacBio long read analysis
@@ -91,9 +92,15 @@ Data courtesy of the [Schatz Lab](http://schatz-lab.org/publications/SKBR3/).   
 
 1. The session loads two tracks.  The top track _**Translocations (Sniffles)**_ contains structural variant calls from a VCF file; the second track contains long-read (Pacbio) alignments from a BAM file. The multicolor alignment blocks are "soft clips".
 
+1. The session loads two tracks.  The top track _**Translocations (Sniffles)**_ contains structural variant calls from a VCF file; the second track contains long-read (Pacbio) alignments from a BAM file. The multicolor alignment blocks are "soft clips".   
+
+    [[/images/circview/SKBR3/Pacbio1.png]]
+
 1. Select **_Show_** from the **_Circular View_** menu.  This will open the circular view window.
 
 1. Right click over the _**Alignments**_ track and select _**Add split reads to circular view**_.
 
-1. Click on the chords in the circular view to see connecting regions in IGV.
+1. Click on the chords in the circular view to see connecting regions in IGV's multi-locus view.  
+
+    [[/images/circview/SKBR3/Pacbio2.png]]    
 
