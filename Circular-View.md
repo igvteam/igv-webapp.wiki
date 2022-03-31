@@ -76,6 +76,8 @@ Data courtesy of the [Schatz Lab](http://schatz-lab.org/publications/SKBR3/).   
 
 1. The session loads two tracks. The top track _**Translocations (Delly)**_ contains structural variant calls from a VCF file; the second track contains paired-end alignments from a BAM file. The alignments are color-coded by the chromosomes of the mates; pairs where both reads  align to the same chromosome are grey.  
 
+    [[/images/circview/SKBR3/Illumina1.png]]    
+
 1. Select **_Show_** from the **_Circular View_** menu.  This will open the circular view window.
 
 1. Right click over the _**Alignments**_ track and select _**Add discordant pairs to circular view**_.
