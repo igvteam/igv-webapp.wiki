@@ -1,4 +1,4 @@
-### # Issue regarding integration of JuiceboxJS into IGV Web App
+### # Design issues regarding integration of JuiceboxJS into IGV Web App
 * The track can probably be auto-updated, rather than updated by explicit button push, and just function from the users perspective as a normal track. The idea here is the track doesn’t need the Hi-C map to function.
 * Perhaps loading a “.hic” file from the tracks menu opens a JB map and the associated track,  the JB map view being an alternative view
 * Following this thinking, perhaps we can have multiple JB maps/tracks open at a time.    It seems a bit arbitrary to limit to 1
